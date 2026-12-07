@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taha AI - Smart AI Agent</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<div class="logo">Taha<span> AI</span></div>
+<div class="links"><a href="#">Home</a><a href="#chat">Live Demo</a><a href="#price">Pricing</a></div>
+<button class="btn" onclick="document.getElementById('msgInput').focus()">Try Free</button>
+</nav>
+
+<div class="hero">
+<h1>Your Smart <span>AI Agent</span><br>That Works 24/7</h1>
+<p>Apne business ke liye AI Agent banwayen. Ye customer se baat karega, order lega aur sawalon ka jawab dega.</p>
+<button class="btn" onclick="document.getElementById('msgInput').focus()">Live Demo Try Karo 👇</button>
+</div>
+
+<div class="chat-box" id="chat">
+<div class="chat-head"><span class="dot"></span><b>Taha AI Agent</b> <span class="online">● Online</span></div>
+<div id="messages">
+<div class="msg ai">👋 Assalam-o-Alaikum! Main Taha AI hoon. Mujhse poocho: <b>"price kya hai?"</b> ya <b>"order kaise karun?"</b></div>
+</div>
+<div class="input-area">
+<input id="msgInput" placeholder="Yahan likho... jaise: price kya hai?" onkeypress="if(event.key==='Enter') sendMsg()">
+<button class="btn" onclick="sendMsg()">Send ➤</button>
+</div>
+</div>
+
+<div class="features">
+<div class="card"><h3>⚡ Instant Reply</h3><p>Customer ko 1 second me jawab. Koi missed order nahi.</p></div>
+<div class="card"><h3
